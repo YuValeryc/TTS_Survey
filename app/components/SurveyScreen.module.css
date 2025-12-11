@@ -1,0 +1,203 @@
+/* SurveyScreen.module.css */
+.container {
+    max-width: 600px;
+    width: 100%;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.progressBarTrack {
+    width: 100%;
+    height: 6px;
+    background: #334155;
+    margin-bottom: 2rem;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.progressBarFill {
+    height: 100%;
+    background: linear-gradient(90deg, #6366f1, #a855f7);
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.badge {
+    background: rgba(51, 65, 85, 0.5);
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    color: #94a3b8;
+    border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.badgeHighlight {
+    color: white;
+    font-weight: 700;
+    margin-right: 4px;
+}
+
+.card {
+    background: rgba(30, 41, 59, 0.3);
+    border: 1px solid rgba(51, 65, 85, 0.5);
+    border-radius: 20px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    backdrop-filter: blur(10px);
+}
+
+.label {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #e2e8f0;
+    margin-bottom: 0.75rem;
+}
+
+.audioPlayer {
+    width: 100%;
+    height: 48px;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    outline: none;
+}
+
+/* Star Rating */
+.starContainer {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.starBtn {
+    font-size: 2rem;
+    color: #475569;
+    cursor: pointer;
+    transition: transform 0.2s, color 0.2s;
+    background: none;
+    border: none;
+}
+
+.starBtn:hover {
+    transform: scale(1.2);
+}
+
+.starActive {
+    color: #fbbf24;
+}
+
+.scaleDesc {
+    font-size: 0.8rem;
+    color: #64748b;
+    margin-top: -0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* SMOS Section */
+.refSection {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.1);
+    animation: slideDown 0.4s ease-out;
+}
+
+.refBox {
+    background: rgba(99, 102, 241, 0.1);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    padding: 1.5rem;
+    border-radius: 16px;
+}
+
+.sliderInput {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 8px;
+    background: #334155;
+    border-radius: 4px;
+    outline: none;
+    margin: 1.5rem 0;
+    cursor: pointer;
+}
+
+.sliderInput::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #6366f1;
+    cursor: pointer;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
+    transition: box-shadow 0.2s;
+}
+
+.sliderInput::-webkit-slider-thumb:hover {
+    box-shadow: 0 0 0 8px rgba(99, 102, 241, 0.2);
+}
+
+.sliderLabels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #94a3b8;
+}
+
+.sliderValue {
+    font-weight: bold;
+    font-size: 1rem;
+    color: white;
+}
+
+.nextBtn {
+    width: 100%;
+    padding: 1rem;
+    background: white;
+    color: #0f172a;
+    font-weight: 700;
+    border-radius: 14px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.nextBtn:hover:not(:disabled) {
+    background: #f1f5f9;
+    transform: translateY(-2px);
+}
+
+.nextBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

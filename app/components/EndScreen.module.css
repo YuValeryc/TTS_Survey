@@ -1,0 +1,135 @@
+/* EndScreen.module.css */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    animation: scaleIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.iconWrapper {
+    width: 80px;
+    height: 80px;
+    background: rgba(34, 197, 94, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.icon {
+    font-size: 2.5rem;
+    color: #4ade80;
+}
+
+.title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.message {
+    color: #94a3b8;
+    margin-bottom: 3rem;
+}
+
+.section {
+    width: 100%;
+    max-width: 500px;
+    border-top: 1px solid rgba(148, 163, 184, 0.1);
+    padding-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.analyzeBtn {
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(135deg, #9333ea, #7e22ce);
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(147, 51, 234, 0.3);
+    transition: all 0.2s;
+}
+
+.analyzeBtn:hover:not(:disabled) {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+}
+
+.analyzeBtn:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.analysisResult {
+    margin-top: 1.5rem;
+    background: rgba(15, 23, 42, 0.5);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: left;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #e2e8f0;
+}
+
+.rewardTitle {
+    font-weight: 600;
+    color: #818cf8;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.rewardLink {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background: rgba(30, 41, 59, 0.5);
+    border: 1px solid rgba(51, 65, 85, 0.5);
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 0.75rem;
+    transition: all 0.2s;
+}
+
+.rewardLink:hover {
+    background: rgba(51, 65, 85, 0.8);
+    border-color: #818cf8;
+}
+
+.resetBtn {
+    background: none;
+    border: none;
+    color: #64748b;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.875rem;
+    margin-top: 1rem;
+}
+
+.resetBtn:hover {
+    color: #94a3b8;
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
